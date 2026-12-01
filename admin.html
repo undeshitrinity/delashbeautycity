@@ -10,7 +10,7 @@
         tailwind.config = {
             theme: {
                 extend: {
-                    colors: { brand: { 500: '#ff6b00', 600: '#e65100' }, charcoal: '#1a1a1a' },
+                    colors: { brand: { 500: '#ec4899', 600: '#db2777', 700: '#be185d' }, charcoal: '#1a1a1a' },
                     fontFamily: { sans: ['"Plus Jakarta Sans"', 'sans-serif'] }
                 }
             }
@@ -42,7 +42,7 @@
     <!-- TOP BAR -->
     <header class="bg-charcoal text-white py-4 px-6 shadow-md flex justify-between items-center">
         <div class="flex items-center gap-3 cursor-pointer" onclick="window.location.href='/'">
-            <div class="w-10 h-10 bg-brand-500 rounded-xl flex items-center justify-center font-black text-xl text-white">D</div>
+            <img src="https://lh3.googleusercontent.com/a-/ALV-UjWVRaNC6AMUHdkKH3pTbk3XFtAvQPnW9sxocINIkdOHA75KOS0=w1351" alt="Delash Beauty City Logo" class="w-10 h-10 rounded-full object-cover shadow">
             <div>
                 <h1 class="font-bold text-lg leading-none">DELASH BEAUTY CITY</h1>
                 <span id="portalRoleSubtitle" class="text-xs text-brand-500 font-semibold uppercase">Admin & In-Store Management Portal</span>
@@ -60,7 +60,7 @@
                     <span class="text-xs font-bold uppercase text-gray-400 tracking-wider">Total Products</span>
                     <h3 id="statTotalProducts" class="text-3xl font-black text-charcoal mt-1">0</h3>
                 </div>
-                <div class="w-12 h-12 bg-orange-50 text-brand-500 rounded-xl flex items-center justify-center text-xl font-bold"><i class="fa-solid fa-boxes-stacked"></i></div>
+                <div class="w-12 h-12 bg-pink-50 text-brand-500 rounded-xl flex items-center justify-center text-xl font-bold"><i class="fa-solid fa-boxes-stacked"></i></div>
             </div>
             <div class="bg-white p-6 rounded-2xl shadow-sm border flex items-center justify-between">
                 <div>
@@ -158,7 +158,7 @@
                     <option value="baby-care-product">Baby Care Product</option>
                     <option value="personal-care-hygiene">Personal Care and Hygiene</option>
                     <option value="fragrances">Fragrances</option>
-                    <option value="health-wellness"> skin Tag remover</option>
+                    <option value="skin-tag-remover">Skin Tag Remover</option>
                 </select>
                 <input type="number" id="newProdPrice" required placeholder="Price (₦) *" class="text-xs p-3 border rounded-xl focus:outline-none focus:border-brand-500">
                 <input type="number" id="newProdStock" required placeholder="Available Stock *" value="10" class="text-xs p-3 border rounded-xl focus:outline-none focus:border-brand-500">
@@ -176,7 +176,7 @@
         <details id="catalogSection" class="bg-white rounded-2xl shadow-sm border p-6 space-y-4 group" open>
             <summary class="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 cursor-pointer list-none">
                 <div class="flex items-center gap-3">
-                    <div class="w-8 h-8 rounded-lg bg-orange-50 text-brand-500 flex items-center justify-center text-sm transition-transform group-open:rotate-90">
+                    <div class="w-8 h-8 rounded-lg bg-pink-50 text-brand-500 flex items-center justify-center text-sm transition-transform group-open:rotate-90">
                         <i class="fa-solid fa-chevron-right"></i>
                     </div>
                     <h2 class="text-xl font-bold text-charcoal">Catalog Inventory & Stock Management</h2>

@@ -1,0 +1,281 @@
+{
+  "products": [
+    {
+      "id": "h1",
+      "name": "Rechargeable Juicer",
+      "category": "household",
+      "price": 9500,
+      "stock": 4,
+      "inStock": true,
+      "img": "",
+      "images": []
+    },
+    {
+      "id": "h2",
+      "name": "Electric Jug",
+      "category": "household",
+      "price": 10000,
+      "stock": 10,
+      "inStock": true,
+      "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDYCWudgSfkkS6Ry56iQq2o1sOoTYi3-6i90OJdGhqUg&s=10"
+    },
+    {
+      "id": "h3",
+      "name": "Chopper & Accessories",
+      "category": "household",
+      "price": 8000,
+      "stock": 8,
+      "inStock": true,
+      "img": "https://images.unsplash.com/photo-1589367920969-ab8e050bbb04?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "h4",
+      "name": "Clean Pot",
+      "category": "household",
+      "price": 17000,
+      "stock": 4,
+      "inStock": true,
+      "img": "https://images.unsplash.com/photo-1584992236310-6edddc08acff?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "hk1",
+      "name": "Mini Hand Dryer",
+      "category": "hairkits",
+      "price": 4300,
+      "stock": 15,
+      "inStock": true,
+      "img": "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "hk2",
+      "name": "Nova 2in1 Straightener",
+      "category": "hairkits",
+      "price": 4500,
+      "stock": 12,
+      "inStock": true,
+      "img": "https://images.unsplash.com/photo-1560869713-7d0a29430803?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "hk3",
+      "name": "Kiki Clipper",
+      "category": "hairkits",
+      "price": 18000,
+      "stock": 6,
+      "inStock": true,
+      "img": "https://images.unsplash.com/photo-1503951914875-452162b0f3f1?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "ck1",
+      "name": "L16 Tripod",
+      "category": "contentkits",
+      "price": 21500,
+      "stock": 7,
+      "inStock": true,
+      "img": "https://images.unsplash.com/photo-1589761920803-fd78970e704a?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "ek1",
+      "name": "Tummy Trimmer",
+      "category": "exercisekits",
+      "price": 5500,
+      "stock": 10,
+      "inStock": true,
+      "img": "https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "sk1",
+      "name": "Face Mask",
+      "category": "skincare",
+      "price": 250,
+      "stock": 49,
+      "inStock": true,
+      "img": "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "gi1",
+      "name": "7-in-1 Men's Gift Set",
+      "category": "giftideas",
+      "price": 23000,
+      "stock": 5,
+      "inStock": true,
+      "img": "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "hb1",
+      "name": "Ladies Hand Bag",
+      "category": "handbags",
+      "price": 12000,
+      "stock": 9,
+      "inStock": true,
+      "img": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "sp1",
+      "name": "Ladies Flat Slippers",
+      "category": "slippers",
+      "price": 4500,
+      "stock": 15,
+      "inStock": true,
+      "img": "https://images.unsplash.com/photo-1603808033192-082d6939d3e1?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "wd1",
+      "name": "Ladies High Heel Wedge",
+      "category": "wedge",
+      "price": 12500,
+      "stock": 8,
+      "inStock": true,
+      "img": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=600&q=80"
+    },
+    {
+      "id": "sd1",
+      "name": "Ladies Flat Sandals",
+      "category": "sandals",
+      "price": 5500,
+      "stock": 10,
+      "inStock": true,
+      "img": "https://images.unsplash.com/photo-1535043934128-cf0b28d52f95?auto=format&fit=crop&w=600&q=80"
+    }
+  ],
+  "orders": [
+    {
+      "id": "ORD-724989",
+      "customerName": "Trinity Undeshi",
+      "phone": "09131282381",
+      "whatsapp": "09131282381",
+      "address": "107 Ogoja Rd",
+      "city": "Obudu",
+      "state": "Cross River",
+      "notes": "",
+      "items": [
+        {
+          "id": "h2",
+          "name": "Electric Jug",
+          "category": "household",
+          "price": 10000,
+          "stock": 5,
+          "inStock": true,
+          "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDYCWudgSfkkS6Ry56iQq2o1sOoTYi3-6i90OJdGhqUg&s=10",
+          "qty": 2
+        },
+        {
+          "id": "h1",
+          "name": "Rechargeable Juicer",
+          "category": "household",
+          "price": 9500,
+          "stock": 10,
+          "inStock": true,
+          "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTja2PUZr9oZ8wloullgXJP4sV2iI7EodQ2XJzKfEgDWA&s",
+          "qty": 2
+        }
+      ],
+      "totalAmount": 39000,
+      "status": "Completed",
+      "paymentMethod": "Opay Transfer (Stella Inyanguku)",
+      "createdAt": "2026-11-10T01:09:22.055Z"
+    },
+    {
+      "id": "ORD-680819",
+      "customerName": "Trinity Undeshi",
+      "phone": "09131282381",
+      "whatsapp": "09131282381",
+      "address": "107 Ogoja Rd",
+      "city": "Obudu",
+      "state": "Cross River",
+      "notes": "",
+      "items": [
+        {
+          "id": "h1",
+          "name": "Rechargeable Juicer",
+          "category": "household",
+          "price": 9500,
+          "stock": 8,
+          "inStock": true,
+          "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTja2PUZr9oZ8wloullgXJP4sV2iI7EodQ2XJzKfEgDWA&s",
+          "qty": 1
+        },
+        {
+          "id": "h2",
+          "name": "Electric Jug",
+          "category": "household",
+          "price": 10000,
+          "stock": 3,
+          "inStock": true,
+          "img": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTDYCWudgSfkkS6Ry56iQq2o1sOoTYi3-6i90OJdGhqUg&s=10",
+          "qty": 1
+        }
+      ],
+      "totalAmount": 19500,
+      "status": "Pending Verification",
+      "paymentMethod": "Opay Transfer (Stella Inyanguku)",
+      "createdAt": "2026-11-10T01:21:30.986Z"
+    },
+    {
+      "id": "ORD-570294",
+      "customerName": "Trinity Undeshi",
+      "phone": "09131282381",
+      "whatsapp": "09131282381",
+      "address": "107 Ogoja Rd",
+      "city": "Obudu",
+      "state": "Cross River",
+      "notes": "",
+      "items": [
+        {
+          "id": "h3",
+          "name": "Chopper & Accessories",
+          "category": "household",
+          "price": 8000,
+          "stock": 8,
+          "inStock": true,
+          "img": "https://images.unsplash.com/photo-1589367920969-ab8e050bbb04?auto=format&fit=crop&w=600&q=80",
+          "qty": 2
+        },
+        {
+          "id": "h4",
+          "name": "Clean Pot",
+          "category": "household",
+          "price": 17000,
+          "stock": 4,
+          "inStock": true,
+          "img": "https://images.unsplash.com/photo-1584992236310-6edddc08acff?auto=format&fit=crop&w=600&q=80",
+          "qty": 3
+        }
+      ],
+      "totalAmount": 67000,
+      "status": "Pending Verification",
+      "paymentMethod": "Opay Transfer (Stella Inyanguku)",
+      "createdAt": "2026-11-10T01:25:39.557Z"
+    }
+  ],
+  "inStoreOrders": [
+    {
+      "id": "WALK-303059",
+      "customerName": "undeshi",
+      "phone": "09131282381",
+      "address": "In-store purchase",
+      "items": [
+        {
+          "id": "sk1",
+          "name": "Face Mask",
+          "price": 250,
+          "qty": 1,
+          "img": ""
+        },
+        {
+          "id": "h1",
+          "name": "Rechargeable Juicer",
+          "price": 9500,
+          "qty": 1,
+          "img": ""
+        }
+      ],
+      "discount": 0,
+      "totalAmount": 9750,
+      "paymentMethod": "Transfer",
+      "status": "Paid",
+      "notes": "",
+      "createdAt": "2026-11-10T01:28:22.522Z"
+    }
+  ],
+  "consultations": []
+}
